@@ -1,4 +1,4 @@
-<h1 align="center">✨ Hi, I'm Dhiren — Crafting Beautiful & Smart Digital Experiences (2026 Edition)</h1>
+<h1 align="center">✨ Hi, I'm Dhiren — Crafting Beautiful & Smart Digital Experiences</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="80%" />
